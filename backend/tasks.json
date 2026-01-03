@@ -1,0 +1,26 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Пример задачи 1",
+      "description": "Это первая задача в приложении",
+      "priority": "high",
+      "category": "work",
+      "important": true,
+      "completed": false,
+      "createdAt": "2024-01-03T10:00:00",
+      "updatedAt": "2024-01-03T10:00:00"
+    },
+    {
+      "id": 2,
+      "title": "Пример задачи 2",
+      "description": "Это вторая задача",
+      "priority": "medium",
+      "category": "personal",
+      "important": false,
+      "completed": true,
+      "createdAt": "2024-01-03T10:30:00",
+      "updatedAt": "2024-01-03T11:00:00"
+    }
+  ]
+}

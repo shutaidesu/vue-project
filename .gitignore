@@ -1,0 +1,31 @@
+# Фронтенд
+/frontend/node_modules
+/frontend/dist
+/frontend/.env.local
+/frontend/.env.*.local
+/frontend/*.log
+/frontend/*.pem
+
+# Бэкенд
+/backend/__pycache__
+/backend/*.pyc
+/backend/.pytest_cache
+/backend/.venv
+/backend/venv
+/backend/.env
+/backend/.DS_Store
+
+# IDE
+/.vscode
+/.idea
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
